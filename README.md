@@ -92,57 +92,6 @@ main.py  (entry point — runs 3 test cases)
                     (specific, cited, honest)
 ```
 
-### Agent Responsibilities
-
-
-|
- Agent 
-|
- Input 
-|
- Output 
-|
- Failure Behaviour 
-|
-|
----
-|
----
-|
----
-|
----
-|
-|
-`account_subagent`
-|
-`customer_id`
-|
- Account record with flags & restrictions 
-|
- Returns structured failure dict 
-|
-|
-`policy_subagent`
-|
-`flag_type`
-|
- Policy details with rights, appeal, removal 
-|
- Returns structured failure dict 
-|
-|
-`coordinator`
-|
- Both results 
-|
- Synthesized customer response 
-|
- Continues with partial data + notes 
-|
-
----
-
 ## 📁 Project Structure
 
 ```
@@ -395,42 +344,6 @@ Pull requests are welcome. If you're adding a new subagent, follow the same retu
 ```
 
 This keeps the coordinator simple and prevents surprise shapes from breaking the pipeline.
-
----
-
-## 📋 Requirements
-
-
-|
- Requirement 
-|
- Version 
-|
-|
----
-|
----
-|
-|
- Python 
-|
- 3.8 or higher 
-|
-|
-`anthropic`
-|
- Latest 
-|
-|
-`python-dotenv`
-|
- Latest 
-|
-|
- Anthropic API key 
-|
- Required 
-|
 
 ---
 
